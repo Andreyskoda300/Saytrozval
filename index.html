@@ -97,7 +97,18 @@ footer{background:var(--head);color:#9aa4af;padding:22px 0;font-size:14px}
 @media (max-width:720px){.pm{display:block}.hbtns{display:none!important}.top{display:none}header.nav .wrap{padding:12px 16px}.logo{font-size:22px}}
 .pm .dd a{display:flex;align-items:center;gap:12px}
 .pm .dd svg{width:26px;height:26px;flex:none}
-.gal img{aspect-ratio:3/4}
+.gal img{aspect-ratio:4/3;height:auto;width:100%}
+.gal:not(.duo){grid-template-columns:repeat(3,1fr)}
+.gal img[alt^="Volkswagen Jetta"]{object-position:center 64%}
+.gal img[alt^="Tesla"]{object-position:center 52%}
+.gal img[alt^="Кріплення"]{object-position:center 63%}
+.gal img[alt^="Mercedes"]{object-position:center 47%}
+.gal img[alt^="VAG Service: розвал"]{object-position:center 50%}
+.gal img[alt^="Touareg на 3D"]{object-position:center 64%}
+.gal img[alt^="3D-стенд Hunter у"]{object-position:center 36%}
+.gal img[alt^="Мішень"]{object-position:center 70%}
+@media (max-width:720px){.gal:not(.duo){grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gal img{aspect-ratio:1/1}}
 .duo{margin-top:24px;grid-template-columns:repeat(2,1fr)}
 .map iframe{display:block;width:100%;height:340px;border:0}
 @media (max-width:720px){.map iframe{height:300px}}
@@ -112,7 +123,7 @@ footer{background:var(--head);color:#9aa4af;padding:22px 0;font-size:14px}
 
 <header class="nav"><div class="wrap">
 <a class="logo" href="#"><span>VAG</span> Service</a>
-<nav><a href="#work">Роботи</a><a href="#fleet">Автопарки</a><a href="#prices">Ціни</a><a href="#how">Як це працює</a><a href="#why">Переваги</a><a href="#faq">Питання</a><a href="#contacts">Контакти</a></nav>
+<nav><a href="#work">Роботи</a><a href="#prices">Ціни</a><a href="#how">Як це працює</a><a href="#why">Переваги</a><a href="#faq">Питання</a><a href="#contacts">Контакти</a></nav>
 <div class="row hbtns" style="margin:0">
 <a class="btn sm tg" data-tg href="https://t.me/Slinesto">Telegram</a>
 <a class="btn sm vb" data-vb href="viber://chat?number=%2B380971201110">Viber</a>
